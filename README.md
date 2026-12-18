@@ -61,24 +61,25 @@ Agent：✅ 采访 6 轮，素材库 R1–R6 已落盘
 
 把下面整句话发给你的 AI Agent：
 
-> 请从 GitHub 安装 interview-first-writer 技能：克隆 https://github.com/wjxutopia/interview-first-writer.git ，把整个文件夹复制到你的用户技能目录（如 `~/.office-raccoon/agent/skills/`），读一遍 `SKILL.md` 确认触发条件与五条底线，然后告诉我装好了。
+> 请从 GitHub 安装 interview-first-writer 技能：克隆 https://github.com/wjxutopia/interview-first-writer.git ，把整个文件夹复制到你的 Agent 技能目录（Claude Code 为 `~/.claude/skills/`，Codex 为 `~/.agents/skills/`，其他 Agent 按其文档），读一遍 `SKILL.md` 确认触发条件与五条底线，然后告诉我装好了。
 
 手动安装：
 
 ```bash
-# macOS / Linux
+# macOS / Linux（以 Claude Code 为例）
 git clone https://github.com/wjxutopia/interview-first-writer.git
-cp -r interview-first-writer ~/.office-raccoon/agent/skills/
+cp -r interview-first-writer ~/.claude/skills/
 ```
 
 ```powershell
-# Windows PowerShell
+# Windows PowerShell（以 Claude Code 为例）
 git clone https://github.com/wjxutopia/interview-first-writer.git
-Copy-Item -Recurse interview-first-writer "$env:USERPROFILE\.office-raccoon\agent\skills\"
+Copy-Item -Recurse interview-first-writer "$env:USERPROFILE\.claude\skills\"
 ```
 
 > 💡 文件夹名保持 `interview-first-writer`，与 `SKILL.md` 里的 `name` 一致。
-> 💡 用其他 Agent？复制到它的用户技能目录即可（Claude Code、Cursor 等按各自的 skills 目录放）。
+> 💡 用 Codex？全局技能目录为 `~/.agents/skills/`（项目内可用 `.agents/skills/`），以官方文档为准。
+> 💡 用 Cursor、Windsurf 等其他 Agent？把文件夹放进它自己的 skills 目录即可，路径以对应文档为准。
 > 💡 已有同名目录时先备份旧的，再覆盖；`references/` 与 `assets/templates/` 要一起复制。
 
 ## 🚀 使用
